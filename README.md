@@ -112,7 +112,7 @@ padding-top:15px;color:var(--mut);font-size:13px;
 </div>
 
 <div class="date">
-تاريخ البيان: 25-12-2026
+تاريخ البيان: 26-12-2026
 </div>
 </section>
 
